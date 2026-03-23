@@ -1,0 +1,18 @@
+# --- Serveur Web API (FastAPI) ---
+fastapi==0.109.0
+uvicorn==0.27.0
+
+# --- Moteur de Scraping (Playwright) ---
+playwright==1.42.0
+asyncio==3.4.3
+
+# --- Analyse de Données ---
+pandas==2.2.0
+# Dépendance nécessaire pour lire les fichiers CSV complexes
+python-dateutil==2.8.2
+
+# --- Requêtes HTTP & IA ---
+requests==2.31.0
+
+# --- Planification des tâches (Automatique) ---
+apscheduler==3.10.4
